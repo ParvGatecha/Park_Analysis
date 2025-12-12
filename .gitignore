@@ -1,0 +1,4 @@
+cache/
+output/bangalore/qgis_layers/suitability_grid.geojson
+__pycache__/
+*.pyc
